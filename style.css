@@ -1,0 +1,27 @@
+*,
+**,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {color:white;
+    text-align: center;
+}
+
+.bodyApp {
+    background-color: rgba(79, 156, 6, 0.77);padding: 20px;border-radius: 15px;
+
+}
+
+.container-fluid {
+    padding-top: 150px;
+    background: linear-gradient(45deg, rgba(5, 248, 5, 0.6), rgba(243, 243, 94, 0.57));
+    height: 100vh;
+ 
+    margin-inline: 0;
+    
+}
+input{width:100%;}
+label{color:white;}
